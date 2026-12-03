@@ -1,0 +1,480 @@
+Training map-sharing cars for 1,200,000 agent-steps on 1 CPU thread(s). Saving to models/summit_team.pt
+    1,966 steps    0.1 min  summit    0%  explored   22%  episode  73.8 steps  return   1.22  entropy 1.44
+    3,675 steps    0.2 min  summit    0%  explored   27%  episode 100.6 steps  return   1.36  entropy 1.43
+    5,581 steps    0.3 min  summit    0%  explored   26%  episode 105.2 steps  return   1.27  entropy 1.43
+    7,598 steps    0.4 min  summit    0%  explored   28%  episode 112.0 steps  return   1.33  entropy 1.43
+    9,771 steps    0.6 min  summit    0%  explored   29%  episode 115.2 steps  return   1.33  entropy 1.42
+   11,831 steps    0.8 min  summit    2%  explored   31%  episode 122.0 steps  return   1.56  entropy 1.42
+   13,975 steps    0.9 min  summit    4%  explored   32%  episode 126.1 steps  return   1.81  entropy 1.42
+   15,831 steps    1.1 min  summit    4%  explored   33%  episode 127.8 steps  return   1.86  entropy 1.42
+   18,257 steps    1.3 min  summit    4%  explored   34%  episode 130.8 steps  return   1.91  entropy 1.41
+   20,084 steps    1.4 min  summit    6%  explored   36%  episode 138.6 steps  return   2.04  entropy 1.41
+   22,019 steps    1.6 min  summit    8%  explored   36%  episode 143.2 steps  return   2.13  entropy 1.39
+   24,219 steps    1.7 min  summit   10%  explored   36%  episode 143.3 steps  return   2.33  entropy 1.38
+   26,235 steps    1.8 min  summit   10%  explored   36%  episode 141.0 steps  return   2.27  entropy 1.37
+   28,474 steps    1.9 min  summit   12%  explored   36%  episode 142.6 steps  return   2.28  entropy 1.35
+   30,835 steps    2.0 min  summit   14%  explored   37%  episode 147.2 steps  return   2.49  entropy 1.35
+   33,046 steps    2.2 min  summit   16%  explored   38%  episode 154.1 steps  return   2.51  entropy 1.33
+   35,519 steps    2.4 min  summit   20%  explored   38%  episode 155.2 steps  return   3.02  entropy 1.31
+   37,869 steps    2.6 min  summit   22%  explored   37%  episode 155.6 steps  return   3.19  entropy 1.27
+   40,462 steps    2.8 min  summit   22%  explored   38%  episode 157.7 steps  return   3.31  entropy 1.23
+   43,104 steps    3.0 min  summit   24%  explored   36%  episode 163.0 steps  return   3.48  entropy 1.24
+   45,872 steps    3.2 min  summit   26%  explored   35%  episode 164.3 steps  return   3.63  entropy 1.32
+   48,283 steps    3.4 min  summit   26%  explored   34%  episode 171.9 steps  return   3.66  entropy 1.27
+   50,844 steps    3.5 min  summit   26%  explored   34%  episode 172.3 steps  return   3.88  entropy 1.23
+   53,263 steps    3.6 min  summit   26%  explored   32%  episode 179.2 steps  return   3.84  entropy 1.25
+   55,939 steps    3.7 min  summit   26%  explored   31%  episode 178.8 steps  return   3.96  entropy 1.24
+   58,506 steps    3.9 min  summit   26%  explored   30%  episode 178.3 steps  return   3.97  entropy 1.29
+   60,820 steps    4.0 min  summit   28%  explored   30%  episode 181.4 steps  return   4.16  entropy 1.30
+   63,309 steps    4.1 min  summit   30%  explored   30%  episode 180.9 steps  return   4.40  entropy 1.27
+   65,514 steps    4.3 min  summit   28%  explored   30%  episode 186.0 steps  return   4.22  entropy 1.20
+   67,967 steps    4.4 min  summit   28%  explored   30%  episode 185.9 steps  return   4.19  entropy 1.12
+   70,489 steps    4.5 min  summit   32%  explored   30%  episode 192.8 steps  return   4.61  entropy 1.18
+   73,116 steps    4.7 min  summit   34%  explored   29%  episode 194.4 steps  return   4.80  entropy 1.17
+   75,854 steps    4.8 min  summit   34%  explored   28%  episode 200.5 steps  return   4.72  entropy 1.15
+   78,357 steps    4.9 min  summit   34%  explored   28%  episode 200.9 steps  return   4.70  entropy 1.15
+   81,161 steps    5.1 min  summit   34%  explored   28%  episode 203.9 steps  return   4.68  entropy 1.19
+   83,888 steps    5.2 min  summit   28%  explored   27%  episode 214.5 steps  return   3.98  entropy 1.16
+   86,586 steps    5.4 min  summit   28%  explored   27%  episode 215.4 steps  return   3.97  entropy 1.10
+   89,142 steps    5.5 min  summit   28%  explored   26%  episode 222.1 steps  return   3.92  entropy 1.14
+   92,114 steps    5.7 min  summit   26%  explored   26%  episode 219.9 steps  return   3.64  entropy 1.15
+   94,877 steps    5.8 min  summit   26%  explored   25%  episode 219.6 steps  return   3.63  entropy 1.05
+   97,383 steps    6.0 min  summit   28%  explored   26%  episode 221.4 steps  return   3.87  entropy 1.12
+   99,991 steps    6.1 min  summit   26%  explored   25%  episode 220.9 steps  return   3.66  entropy 1.17
+  102,706 steps    6.3 min  summit   30%  explored   25%  episode 216.6 steps  return   4.06  entropy 1.19
+  105,422 steps    6.4 min  summit   26%  explored   26%  episode 221.0 steps  return   3.66  entropy 1.12
+  108,293 steps    6.6 min  summit   26%  explored   26%  episode 218.2 steps  return   3.64  entropy 1.00
+  111,183 steps    6.7 min  summit   26%  explored   26%  episode 218.2 steps  return   3.65  entropy 0.96
+  113,894 steps    6.9 min  summit   26%  explored   26%  episode 221.5 steps  return   3.67  entropy 0.86
+  116,731 steps    7.1 min  summit   26%  explored   26%  episode 224.6 steps  return   3.67  entropy 0.91
+  119,557 steps    7.2 min  summit   24%  explored   25%  episode 223.6 steps  return   3.43  entropy 0.94
+  122,309 steps    7.4 min  summit   20%  explored   25%  episode 232.4 steps  return   3.05  entropy 0.98
+  125,100 steps    7.5 min  summit   22%  explored   25%  episode 235.8 steps  return   3.26  entropy 0.90
+  127,904 steps    7.7 min  summit   18%  explored   24%  episode 236.5 steps  return   2.77  entropy 0.99
+  130,492 steps    7.8 min  summit   16%  explored   24%  episode 234.7 steps  return   2.56  entropy 0.89
+  133,190 steps    7.9 min  summit   16%  explored   24%  episode 237.4 steps  return   2.58  entropy 0.96
+  135,874 steps    8.1 min  summit   12%  explored   23%  episode 238.0 steps  return   2.11  entropy 0.98
+  138,485 steps    8.2 min  summit   16%  explored   23%  episode 232.2 steps  return   2.53  entropy 1.08
+  141,188 steps    8.4 min  summit   12%  explored   23%  episode 236.4 steps  return   2.06  entropy 0.96
+  143,401 steps    8.5 min  summit   16%  explored   23%  episode 230.4 steps  return   2.52  entropy 0.84
+  145,986 steps    8.6 min  summit   18%  explored   24%  episode 225.8 steps  return   2.79  entropy 0.82
+  148,866 steps    8.8 min  summit   18%  explored   23%  episode 229.7 steps  return   2.79  entropy 0.94
+  151,394 steps    8.9 min  summit   18%  explored   23%  episode 227.7 steps  return   2.77  entropy 0.79
+  154,042 steps    9.1 min  summit   18%  explored   23%  episode 229.4 steps  return   2.75  entropy 0.84
+  156,781 steps    9.2 min  summit   20%  explored   24%  episode 229.2 steps  return   3.05  entropy 0.95
+  159,439 steps    9.3 min  summit   18%  explored   24%  episode 231.7 steps  return   2.78  entropy 0.86
+  162,227 steps    9.5 min  summit   18%  explored   23%  episode 233.3 steps  return   2.73  entropy 0.78
+  164,991 steps    9.6 min  summit   20%  explored   23%  episode 234.8 steps  return   2.97  entropy 1.01
+  167,714 steps    9.8 min  summit   18%  explored   23%  episode 238.3 steps  return   2.78  entropy 0.87
+  170,356 steps    9.9 min  summit   16%  explored   23%  episode 242.0 steps  return   2.56  entropy 0.70
+  173,155 steps   10.1 min  summit   16%  explored   23%  episode 243.3 steps  return   2.56  entropy 0.62
+  175,730 steps   10.2 min  summit   18%  explored   22%  episode 248.9 steps  return   2.72  entropy 0.74
+  178,548 steps   10.3 min  summit   16%  explored   22%  episode 248.9 steps  return   2.47  entropy 0.75
+  181,066 steps   10.5 min  summit   14%  explored   22%  episode 249.2 steps  return   2.26  entropy 0.72
+  183,796 steps   10.6 min  summit   14%  explored   22%  episode 248.4 steps  return   2.26  entropy 0.55
+  186,261 steps   10.8 min  summit   14%  explored   21%  episode 249.8 steps  return   2.30  entropy 0.74
+  189,019 steps   10.9 min  summit   16%  explored   21%  episode 249.3 steps  return   2.53  entropy 0.71
+  191,837 steps   11.0 min  summit   16%  explored   21%  episode 250.6 steps  return   2.52  entropy 0.59
+  194,635 steps   11.2 min  summit   16%  explored   21%  episode 253.8 steps  return   2.49  entropy 0.42
+  197,436 steps   11.3 min  summit   18%  explored   21%  episode 255.9 steps  return   2.70  entropy 0.43
+  200,186 steps   11.5 min  summit   18%  explored   21%  episode 255.7 steps  return   2.71  entropy 0.36
+  202,863 steps   11.6 min  summit   22%  explored   20%  episode 260.6 steps  return   3.08  entropy 0.36
+  205,689 steps   11.8 min  summit   22%  explored   20%  episode 265.5 steps  return   3.10  entropy 0.38
+  208,522 steps   11.9 min  summit   20%  explored   19%  episode 265.9 steps  return   2.93  entropy 0.38
+  211,282 steps   12.1 min  summit   20%  explored   19%  episode 269.0 steps  return   2.89  entropy 0.50
+  213,957 steps   12.2 min  summit   20%  explored   19%  episode 271.7 steps  return   2.93  entropy 0.49
+  216,728 steps   12.3 min  summit   20%  explored   19%  episode 272.1 steps  return   2.92  entropy 0.50
+  219,422 steps   12.5 min  summit   22%  explored   19%  episode 275.8 steps  return   3.10  entropy 0.63
+  222,301 steps   12.6 min  summit   22%  explored   19%  episode 277.5 steps  return   3.09  entropy 0.65
+  224,955 steps   12.8 min  summit   20%  explored   18%  episode 277.7 steps  return   2.80  entropy 0.66
+  227,659 steps   12.9 min  summit   18%  explored   18%  episode 280.4 steps  return   2.51  entropy 0.72
+  230,309 steps   13.1 min  summit   18%  explored   18%  episode 276.8 steps  return   2.52  entropy 0.75
+  232,942 steps   13.2 min  summit   20%  explored   18%  episode 275.2 steps  return   2.72  entropy 0.87
+  235,455 steps   13.3 min  summit   18%  explored   18%  episode 274.1 steps  return   2.50  entropy 0.88
+  238,290 steps   13.5 min  summit   20%  explored   18%  episode 274.2 steps  return   2.73  entropy 0.89
+  240,813 steps   13.6 min  summit   18%  explored   19%  episode 270.5 steps  return   2.47  entropy 0.96
+  243,217 steps   13.7 min  summit   16%  explored   19%  episode 267.8 steps  return   2.27  entropy 1.03
+  245,534 steps   13.9 min  summit   14%  explored   19%  episode 264.2 steps  return   2.08  entropy 1.17
+  247,329 steps   14.0 min  summit   12%  explored   19%  episode 258.4 steps  return   1.84  entropy 1.17
+  249,401 steps   14.1 min  summit   14%  explored   20%  episode 255.7 steps  return   2.09  entropy 1.18
+  251,405 steps   14.2 min  summit   10%  explored   20%  episode 251.8 steps  return   1.66  entropy 1.15
+  253,811 steps   14.3 min  summit   12%  explored   20%  episode 247.0 steps  return   1.84  entropy 1.12
+  256,161 steps   14.5 min  summit   14%  explored   21%  episode 244.3 steps  return   2.17  entropy 1.10
+  258,875 steps   14.6 min  summit   16%  explored   21%  episode 241.3 steps  return   2.41  entropy 1.17
+  261,145 steps   14.7 min  summit   12%  explored   21%  episode 238.6 steps  return   1.98  entropy 1.18
+  263,296 steps   14.8 min  summit   10%  explored   21%  episode 225.7 steps  return   1.80  entropy 1.26
+  265,587 steps   15.0 min  summit   10%  explored   22%  episode 214.9 steps  return   1.81  entropy 1.24
+  268,006 steps   15.1 min  summit   12%  explored   22%  episode 208.0 steps  return   2.07  entropy 1.23
+  270,489 steps   15.2 min  summit   12%  explored   22%  episode 206.7 steps  return   2.03  entropy 1.22
+  272,873 steps   15.3 min  summit   14%  explored   22%  episode 205.6 steps  return   2.25  entropy 1.18
+  274,935 steps   15.5 min  summit   14%  explored   23%  episode 201.8 steps  return   2.28  entropy 1.21
+  277,166 steps   15.6 min  summit   12%  explored   23%  episode 201.7 steps  return   2.13  entropy 1.25
+  279,552 steps   15.7 min  summit   12%  explored   24%  episode 200.8 steps  return   2.15  entropy 1.26
+  281,715 steps   15.8 min  summit   12%  explored   24%  episode 201.8 steps  return   2.21  entropy 1.31
+  283,934 steps   15.9 min  summit   12%  explored   25%  episode 201.2 steps  return   2.21  entropy 1.35
+  286,248 steps   16.1 min  summit   14%  explored   27%  episode 203.6 steps  return   2.54  entropy 1.36
+  288,370 steps   16.2 min  summit   12%  explored   28%  episode 205.7 steps  return   2.40  entropy 1.36
+  290,590 steps   16.3 min  summit   16%  explored   30%  episode 202.9 steps  return   2.75  entropy 1.33
+  292,833 steps   16.4 min  summit   20%  explored   31%  episode 198.8 steps  return   3.28  entropy 1.32
+  295,338 steps   16.5 min  summit   22%  explored   33%  episode 196.1 steps  return   3.58  entropy 1.32
+  297,821 steps   16.7 min  summit   22%  explored   33%  episode 197.2 steps  return   3.59  entropy 1.35
+  300,237 steps   16.8 min  summit   22%  explored   34%  episode 195.0 steps  return   3.62  entropy 1.33
+  302,527 steps   16.9 min  summit   24%  explored   35%  episode 189.3 steps  return   3.87  entropy 1.32
+  304,851 steps   17.0 min  summit   28%  explored   37%  episode 184.9 steps  return   4.31  entropy 1.36
+  307,409 steps   17.2 min  summit   34%  explored   38%  episode 184.0 steps  return   5.02  entropy 1.36
+  309,910 steps   17.3 min  summit   36%  explored   40%  episode 185.5 steps  return   5.21  entropy 1.36
+  312,368 steps   17.4 min  summit   40%  explored   40%  episode 183.8 steps  return   5.76  entropy 1.35
+  314,665 steps   17.6 min  summit   40%  explored   42%  episode 185.0 steps  return   5.79  entropy 1.36
+  316,945 steps   17.7 min  summit   40%  explored   42%  episode 183.4 steps  return   5.73  entropy 1.34
+  319,360 steps   17.8 min  summit   42%  explored   43%  episode 182.4 steps  return   6.00  entropy 1.34
+  321,750 steps   17.9 min  summit   38%  explored   45%  episode 178.6 steps  return   5.63  entropy 1.35
+  324,343 steps   18.1 min  summit   38%  explored   46%  episode 177.3 steps  return   5.71  entropy 1.33
+  326,760 steps   18.2 min  summit   34%  explored   46%  episode 177.1 steps  return   5.33  entropy 1.31
+  329,163 steps   18.3 min  summit   30%  explored   47%  episode 176.5 steps  return   4.99  entropy 1.28
+  331,485 steps   18.5 min  summit   26%  explored   46%  episode 177.3 steps  return   4.54  entropy 1.30
+  333,753 steps   18.6 min  summit   22%  explored   45%  episode 179.6 steps  return   4.15  entropy 1.31
+  336,294 steps   18.7 min  summit   22%  explored   44%  episode 179.6 steps  return   4.15  entropy 1.34
+  338,960 steps   18.9 min  summit   18%  explored   44%  episode 177.7 steps  return   3.77  entropy 1.37
+  341,413 steps   19.0 min  summit   14%  explored   44%  episode 176.3 steps  return   3.32  entropy 1.37
+  343,783 steps   19.1 min  summit   14%  explored   44%  episode 181.5 steps  return   3.25  entropy 1.37
+  345,998 steps   19.2 min  summit   16%  explored   43%  episode 180.4 steps  return   3.42  entropy 1.36
+  348,473 steps   19.4 min  summit   16%  explored   43%  episode 179.6 steps  return   3.42  entropy 1.36
+  350,904 steps   19.5 min  summit   14%  explored   42%  episode 180.8 steps  return   3.19  entropy 1.36
+  353,175 steps   19.6 min  summit   14%  explored   42%  episode 181.4 steps  return   3.13  entropy 1.37
+  355,670 steps   19.7 min  summit   12%  explored   43%  episode 180.8 steps  return   2.97  entropy 1.37
+  357,990 steps   19.9 min  summit   10%  explored   43%  episode 179.8 steps  return   2.71  entropy 1.37
+  360,272 steps   20.0 min  summit   10%  explored   44%  episode 179.6 steps  return   2.78  entropy 1.38
+  362,809 steps   20.1 min  summit   18%  explored   44%  episode 177.3 steps  return   3.52  entropy 1.38
+  364,861 steps   20.2 min  summit   20%  explored   45%  episode 175.9 steps  return   3.88  entropy 1.38
+  367,394 steps   20.4 min  summit   18%  explored   45%  episode 177.9 steps  return   3.70  entropy 1.38
+  369,415 steps   20.5 min  summit   16%  explored   46%  episode 178.9 steps  return   3.51  entropy 1.37
+  371,910 steps   20.6 min  summit   20%  explored   46%  episode 179.5 steps  return   3.94  entropy 1.36
+  374,296 steps   20.8 min  summit   24%  explored   46%  episode 180.2 steps  return   4.40  entropy 1.33
+  376,825 steps   20.9 min  summit   24%  explored   46%  episode 180.5 steps  return   4.38  entropy 1.26
+  379,337 steps   21.0 min  summit   24%  explored   44%  episode 189.8 steps  return   4.33  entropy 1.10
+  381,978 steps   21.2 min  summit   28%  explored   42%  episode 193.4 steps  return   4.64  entropy 1.04
+  384,869 steps   21.3 min  summit   30%  explored   40%  episode 195.3 steps  return   4.76  entropy 1.04
+  387,668 steps   21.5 min  summit   26%  explored   38%  episode 201.1 steps  return   4.36  entropy 1.02
+  390,681 steps   21.7 min  summit   20%  explored   37%  episode 207.7 steps  return   3.62  entropy 1.00
+  393,562 steps   21.8 min  summit   20%  explored   34%  episode 216.4 steps  return   3.40  entropy 1.01
+  396,497 steps   22.0 min  summit   20%  explored   33%  episode 219.5 steps  return   3.34  entropy 0.95
+  399,251 steps   22.1 min  summit   20%  explored   30%  episode 230.4 steps  return   3.18  entropy 0.95
+  402,073 steps   22.3 min  summit   18%  explored   27%  episode 234.1 steps  return   2.82  entropy 0.93
+  404,951 steps   22.4 min  summit   16%  explored   26%  episode 239.3 steps  return   2.57  entropy 0.99
+  407,697 steps   22.6 min  summit   12%  explored   23%  episode 248.3 steps  return   2.03  entropy 1.02
+  410,354 steps   22.7 min  summit   14%  explored   21%  episode 247.6 steps  return   2.17  entropy 1.06
+  413,183 steps   22.9 min  summit   12%  explored   21%  episode 249.1 steps  return   1.94  entropy 1.01
+  416,005 steps   23.0 min  summit   10%  explored   20%  episode 253.6 steps  return   1.70  entropy 0.99
+  418,929 steps   23.2 min  summit    8%  explored   20%  episode 254.0 steps  return   1.48  entropy 1.04
+  421,720 steps   23.3 min  summit    8%  explored   19%  episode 259.6 steps  return   1.43  entropy 1.04
+  424,615 steps   23.5 min  summit   10%  explored   19%  episode 261.9 steps  return   1.63  entropy 1.07
+  427,559 steps   23.6 min  summit   10%  explored   19%  episode 260.3 steps  return   1.62  entropy 1.08
+  430,409 steps   23.8 min  summit   12%  explored   19%  episode 259.9 steps  return   1.84  entropy 1.16
+  433,189 steps   23.9 min  summit   14%  explored   20%  episode 252.3 steps  return   2.12  entropy 1.15
+  435,958 steps   24.0 min  summit   14%  explored   20%  episode 247.1 steps  return   2.16  entropy 1.22
+  438,610 steps   24.2 min  summit   14%  explored   20%  episode 239.7 steps  return   2.03  entropy 1.13
+  441,493 steps   24.3 min  summit   20%  explored   21%  episode 231.9 steps  return   2.70  entropy 1.17
+  444,173 steps   24.5 min  summit   20%  explored   21%  episode 235.9 steps  return   2.72  entropy 1.18
+  447,041 steps   24.6 min  summit   22%  explored   22%  episode 231.3 steps  return   2.96  entropy 1.16
+  449,830 steps   24.8 min  summit   22%  explored   22%  episode 227.2 steps  return   3.02  entropy 1.21
+  452,698 steps   24.9 min  summit   22%  explored   22%  episode 223.9 steps  return   3.04  entropy 1.22
+  455,268 steps   25.0 min  summit   22%  explored   23%  episode 222.7 steps  return   3.06  entropy 1.25
+  458,027 steps   25.2 min  summit   24%  explored   23%  episode 217.1 steps  return   3.30  entropy 1.25
+  460,567 steps   25.3 min  summit   24%  explored   23%  episode 214.0 steps  return   3.25  entropy 1.18
+  463,141 steps   25.5 min  summit   28%  explored   24%  episode 211.8 steps  return   3.68  entropy 1.32
+  465,708 steps   25.6 min  summit   32%  explored   25%  episode 208.9 steps  return   4.15  entropy 1.32
+  468,149 steps   25.7 min  summit   26%  explored   26%  episode 209.4 steps  return   3.73  entropy 1.32
+  470,654 steps   25.8 min  summit   26%  explored   28%  episode 204.7 steps  return   3.81  entropy 1.31
+  473,124 steps   26.0 min  summit   30%  explored   30%  episode 199.2 steps  return   4.32  entropy 1.31
+  475,467 steps   26.1 min  summit   30%  explored   31%  episode 195.9 steps  return   4.41  entropy 1.32
+  478,052 steps   26.2 min  summit   30%  explored   33%  episode 189.2 steps  return   4.54  entropy 1.33
+  480,279 steps   26.4 min  summit   30%  explored   36%  episode 187.9 steps  return   4.68  entropy 1.35
+  482,603 steps   26.5 min  summit   28%  explored   38%  episode 182.3 steps  return   4.60  entropy 1.36
+  485,310 steps   26.6 min  summit   24%  explored   40%  episode 178.0 steps  return   4.25  entropy 1.38
+  487,485 steps   26.7 min  summit   24%  explored   43%  episode 179.2 steps  return   4.28  entropy 1.38
+  489,815 steps   26.9 min  summit   22%  explored   44%  episode 176.0 steps  return   4.09  entropy 1.36
+  491,833 steps   27.0 min  summit   24%  explored   45%  episode 178.3 steps  return   4.36  entropy 1.36
+  494,187 steps   27.1 min  summit   20%  explored   45%  episode 178.0 steps  return   3.96  entropy 1.36
+  496,434 steps   27.3 min  summit   18%  explored   45%  episode 183.5 steps  return   3.69  entropy 1.36
+  498,919 steps   27.4 min  summit   14%  explored   46%  episode 180.0 steps  return   3.26  entropy 1.37
+  501,483 steps   27.5 min  summit   20%  explored   46%  episode 175.7 steps  return   3.85  entropy 1.36
+  503,858 steps   27.7 min  summit   22%  explored   45%  episode 176.6 steps  return   4.00  entropy 1.31
+  506,121 steps   27.8 min  summit   22%  explored   44%  episode 181.9 steps  return   4.04  entropy 1.31
+  508,723 steps   27.9 min  summit   22%  explored   42%  episode 182.2 steps  return   3.93  entropy 1.33
+  511,484 steps   28.1 min  summit   22%  explored   42%  episode 183.2 steps  return   3.92  entropy 1.33
+  513,805 steps   28.2 min  summit   20%  explored   41%  episode 184.2 steps  return   3.60  entropy 1.35
+  516,086 steps   28.3 min  summit   22%  explored   40%  episode 182.1 steps  return   3.79  entropy 1.37
+  518,647 steps   28.5 min  summit   20%  explored   41%  episode 180.8 steps  return   3.67  entropy 1.37
+  520,865 steps   28.6 min  summit   20%  explored   42%  episode 184.6 steps  return   3.76  entropy 1.34
+  523,414 steps   28.7 min  summit   18%  explored   42%  episode 187.6 steps  return   3.58  entropy 1.31
+  526,166 steps   28.9 min  summit   18%  explored   41%  episode 185.6 steps  return   3.62  entropy 1.35
+  528,589 steps   29.0 min  summit   16%  explored   41%  episode 188.8 steps  return   3.33  entropy 1.31
+  531,182 steps   29.2 min  summit   22%  explored   41%  episode 185.1 steps  return   4.04  entropy 1.30
+  533,832 steps   29.3 min  summit   22%  explored   41%  episode 183.5 steps  return   4.05  entropy 1.30
+  536,320 steps   29.4 min  summit   26%  explored   40%  episode 183.0 steps  return   4.46  entropy 1.31
+  538,912 steps   29.6 min  summit   28%  explored   39%  episode 183.7 steps  return   4.62  entropy 1.30
+  541,316 steps   29.7 min  summit   28%  explored   39%  episode 184.6 steps  return   4.57  entropy 1.30
+  543,751 steps   29.8 min  summit   28%  explored   37%  episode 189.0 steps  return   4.43  entropy 1.30
+  546,338 steps   30.0 min  summit   26%  explored   37%  episode 190.4 steps  return   4.18  entropy 1.33
+  548,775 steps   30.1 min  summit   28%  explored   35%  episode 194.7 steps  return   4.24  entropy 1.32
+  551,127 steps   30.2 min  summit   32%  explored   35%  episode 194.4 steps  return   4.64  entropy 1.33
+  553,722 steps   30.4 min  summit   32%  explored   35%  episode 192.4 steps  return   4.59  entropy 1.31
+  556,257 steps   30.5 min  summit   28%  explored   34%  episode 195.4 steps  return   4.13  entropy 1.31
+  559,005 steps   30.7 min  summit   34%  explored   35%  episode 185.5 steps  return   4.76  entropy 1.30
+  561,738 steps   30.8 min  summit   32%  explored   35%  episode 187.8 steps  return   4.55  entropy 1.31
+  564,385 steps   31.0 min  summit   32%  explored   35%  episode 189.4 steps  return   4.60  entropy 1.30
+  566,878 steps   31.1 min  summit   36%  explored   35%  episode 187.5 steps  return   5.03  entropy 1.28
+  569,277 steps   31.2 min  summit   34%  explored   36%  episode 187.7 steps  return   4.86  entropy 1.30
+  571,648 steps   31.4 min  summit   36%  explored   38%  episode 182.6 steps  return   5.25  entropy 1.30
+  573,823 steps   31.5 min  summit   34%  explored   38%  episode 183.3 steps  return   5.05  entropy 1.30
+  576,273 steps   31.6 min  summit   34%  explored   39%  episode 187.7 steps  return   5.19  entropy 1.31
+  578,689 steps   31.7 min  summit   34%  explored   41%  episode 185.2 steps  return   5.29  entropy 1.33
+  581,022 steps   31.9 min  summit   32%  explored   42%  episode 186.7 steps  return   5.16  entropy 1.34
+  583,282 steps   32.0 min  summit   32%  explored   43%  episode 187.7 steps  return   5.19  entropy 1.31
+  585,779 steps   32.1 min  summit   32%  explored   43%  episode 183.7 steps  return   5.23  entropy 1.25
+  588,391 steps   32.3 min  summit   34%  explored   44%  episode 180.9 steps  return   5.45  entropy 1.21
+  590,968 steps   32.4 min  summit   34%  explored   44%  episode 187.0 steps  return   5.42  entropy 1.17
+  593,565 steps   32.5 min  summit   30%  explored   43%  episode 189.9 steps  return   4.94  entropy 1.25
+  595,953 steps   32.7 min  summit   26%  explored   41%  episode 198.2 steps  return   4.45  entropy 1.24
+  598,684 steps   32.8 min  summit   24%  explored   41%  episode 199.2 steps  return   4.19  entropy 1.16
+  601,373 steps   33.0 min  summit   22%  explored   39%  episode 200.6 steps  return   3.86  entropy 1.27
+  603,530 steps   33.1 min  summit   24%  explored   39%  episode 204.5 steps  return   4.04  entropy 1.18
+  606,019 steps   33.2 min  summit   20%  explored   38%  episode 214.3 steps  return   3.52  entropy 1.22
+  608,779 steps   33.4 min  summit   20%  explored   38%  episode 215.6 steps  return   3.51  entropy 1.22
+  611,153 steps   33.5 min  summit   16%  explored   35%  episode 220.5 steps  return   2.98  entropy 1.24
+  613,691 steps   33.6 min  summit   16%  explored   35%  episode 222.2 steps  return   2.97  entropy 1.17
+  616,158 steps   33.8 min  summit   12%  explored   34%  episode 225.0 steps  return   2.57  entropy 1.27
+  618,651 steps   33.9 min  summit   14%  explored   34%  episode 220.8 steps  return   2.77  entropy 1.25
+  621,014 steps   34.0 min  summit   14%  explored   34%  episode 217.9 steps  return   2.82  entropy 1.22
+  623,625 steps   34.2 min  summit   14%  explored   34%  episode 218.5 steps  return   2.81  entropy 1.23
+  625,849 steps   34.3 min  summit   16%  explored   34%  episode 218.7 steps  return   3.05  entropy 1.16
+  628,472 steps   34.4 min  summit   18%  explored   34%  episode 215.0 steps  return   3.26  entropy 1.03
+  631,044 steps   34.6 min  summit   14%  explored   32%  episode 212.9 steps  return   2.77  entropy 1.03
+  633,830 steps   34.7 min  summit   14%  explored   32%  episode 215.0 steps  return   2.73  entropy 1.01
+  636,310 steps   34.8 min  summit   18%  explored   31%  episode 215.9 steps  return   3.10  entropy 1.02
+  638,818 steps   35.0 min  summit   18%  explored   30%  episode 215.9 steps  return   3.12  entropy 1.02
+  641,504 steps   35.1 min  summit   14%  explored   29%  episode 220.7 steps  return   2.65  entropy 1.14
+  643,809 steps   35.2 min  summit   16%  explored   29%  episode 222.9 steps  return   2.83  entropy 1.22
+  646,190 steps   35.4 min  summit   12%  explored   29%  episode 219.5 steps  return   2.40  entropy 1.24
+  648,648 steps   35.5 min  summit   16%  explored   28%  episode 222.1 steps  return   2.70  entropy 1.04
+  651,424 steps   35.6 min  summit   14%  explored   27%  episode 220.0 steps  return   2.39  entropy 1.09
+  654,139 steps   35.8 min  summit   12%  explored   27%  episode 220.3 steps  return   2.19  entropy 1.00
+  656,555 steps   35.9 min  summit   10%  explored   27%  episode 225.2 steps  return   1.97  entropy 1.17
+  659,202 steps   36.1 min  summit   10%  explored   26%  episode 230.7 steps  return   1.97  entropy 1.16
+  661,524 steps   36.2 min  summit   12%  explored   27%  episode 226.2 steps  return   2.19  entropy 1.15
+  664,284 steps   36.3 min  summit   10%  explored   27%  episode 223.7 steps  return   2.03  entropy 1.15
+  666,810 steps   36.5 min  summit   12%  explored   28%  episode 223.4 steps  return   2.26  entropy 1.19
+  669,480 steps   36.6 min  summit   12%  explored   28%  episode 225.7 steps  return   2.23  entropy 1.22
+  672,018 steps   36.7 min  summit   10%  explored   28%  episode 225.8 steps  return   2.01  entropy 1.30
+  674,437 steps   36.9 min  summit   10%  explored   28%  episode 228.5 steps  return   1.99  entropy 1.32
+  677,036 steps   37.0 min  summit   10%  explored   29%  episode 225.9 steps  return   1.99  entropy 1.30
+  679,523 steps   37.1 min  summit   16%  explored   31%  episode 223.4 steps  return   2.65  entropy 1.29
+  682,055 steps   37.3 min  summit   16%  explored   32%  episode 223.4 steps  return   2.69  entropy 1.29
+  684,589 steps   37.4 min  summit   18%  explored   34%  episode 217.3 steps  return   2.85  entropy 1.31
+  686,930 steps   37.5 min  summit   20%  explored   35%  episode 210.9 steps  return   3.18  entropy 1.28
+  689,499 steps   37.7 min  summit   18%  explored   36%  episode 207.6 steps  return   2.98  entropy 1.30
+  691,667 steps   37.8 min  summit   20%  explored   37%  episode 206.8 steps  return   3.25  entropy 1.33
+  694,134 steps   37.9 min  summit   20%  explored   37%  episode 204.1 steps  return   3.14  entropy 1.36
+  696,570 steps   38.1 min  summit   28%  explored   38%  episode 197.6 steps  return   4.03  entropy 1.37
+  699,072 steps   38.2 min  summit   28%  explored   40%  episode 196.0 steps  return   4.17  entropy 1.35
+  701,412 steps   38.3 min  summit   22%  explored   40%  episode 192.2 steps  return   3.61  entropy 1.36
+  704,166 steps   38.5 min  summit   26%  explored   40%  episode 183.4 steps  return   4.02  entropy 1.34
+  706,650 steps   38.6 min  summit   26%  explored   40%  episode 181.3 steps  return   4.14  entropy 1.33
+  709,359 steps   38.7 min  summit   28%  explored   40%  episode 184.7 steps  return   4.33  entropy 1.31
+  711,810 steps   38.9 min  summit   24%  explored   39%  episode 184.5 steps  return   3.88  entropy 1.31
+  714,212 steps   39.0 min  summit   26%  explored   39%  episode 178.4 steps  return   4.06  entropy 1.34
+  717,051 steps   39.2 min  summit   24%  explored   38%  episode 179.7 steps  return   3.98  entropy 1.32
+  719,353 steps   39.3 min  summit   20%  explored   38%  episode 182.3 steps  return   3.51  entropy 1.33
+  722,066 steps   39.4 min  summit   22%  explored   37%  episode 180.8 steps  return   3.72  entropy 1.35
+  724,662 steps   39.6 min  summit   22%  explored   37%  episode 182.9 steps  return   3.75  entropy 1.34
+  727,056 steps   39.7 min  summit   22%  explored   38%  episode 187.6 steps  return   3.83  entropy 1.33
+  729,350 steps   39.8 min  summit   22%  explored   39%  episode 186.6 steps  return   3.89  entropy 1.32
+  731,847 steps   40.0 min  summit   22%  explored   41%  episode 185.0 steps  return   4.02  entropy 1.27
+  734,175 steps   40.1 min  summit   28%  explored   43%  episode 184.2 steps  return   4.73  entropy 1.21
+  736,748 steps   40.2 min  summit   28%  explored   44%  episode 187.6 steps  return   4.81  entropy 1.24
+  739,299 steps   40.4 min  summit   28%  explored   46%  episode 185.6 steps  return   4.86  entropy 1.21
+  741,711 steps   40.5 min  summit   28%  explored   47%  episode 182.3 steps  return   4.90  entropy 1.25
+  744,391 steps   40.6 min  summit   30%  explored   47%  episode 183.2 steps  return   5.12  entropy 1.21
+  746,616 steps   40.8 min  summit   32%  explored   47%  episode 191.4 steps  return   5.38  entropy 1.28
+  749,036 steps   40.9 min  summit   32%  explored   47%  episode 190.7 steps  return   5.28  entropy 1.26
+  751,708 steps   41.0 min  summit   30%  explored   47%  episode 192.5 steps  return   5.09  entropy 1.21
+  754,015 steps   41.2 min  summit   26%  explored   45%  episode 197.2 steps  return   4.51  entropy 1.22
+  756,650 steps   41.3 min  summit   24%  explored   44%  episode 195.2 steps  return   4.25  entropy 1.12
+  759,274 steps   41.4 min  summit   20%  explored   43%  episode 199.2 steps  return   3.79  entropy 1.13
+  761,723 steps   41.6 min  summit   20%  explored   41%  episode 201.7 steps  return   3.65  entropy 1.14
+  764,356 steps   41.7 min  summit   20%  explored   40%  episode 204.1 steps  return   3.65  entropy 1.02
+  766,868 steps   41.8 min  summit   20%  explored   39%  episode 205.0 steps  return   3.63  entropy 1.00
+  769,486 steps   42.0 min  summit   18%  explored   38%  episode 208.1 steps  return   3.36  entropy 1.07
+  771,928 steps   42.1 min  summit   20%  explored   37%  episode 208.8 steps  return   3.52  entropy 1.08
+  774,590 steps   42.2 min  summit   14%  explored   35%  episode 212.8 steps  return   2.77  entropy 1.14
+  777,371 steps   42.4 min  summit   16%  explored   34%  episode 214.5 steps  return   3.01  entropy 1.11
+  779,957 steps   42.5 min  summit   22%  explored   33%  episode 216.1 steps  return   3.65  entropy 1.03
+  782,748 steps   42.7 min  summit   22%  explored   33%  episode 216.0 steps  return   3.61  entropy 1.04
+  785,384 steps   42.8 min  summit   24%  explored   32%  episode 220.6 steps  return   3.75  entropy 1.07
+  787,965 steps   42.9 min  summit   22%  explored   30%  episode 223.7 steps  return   3.49  entropy 1.18
+  790,520 steps   43.1 min  summit   20%  explored   29%  episode 224.6 steps  return   3.25  entropy 1.20
+  793,150 steps   43.2 min  summit   16%  explored   29%  episode 228.6 steps  return   2.87  entropy 1.27
+  795,747 steps   43.3 min  summit   20%  explored   29%  episode 228.5 steps  return   3.27  entropy 1.29
+  798,424 steps   43.5 min  summit   20%  explored   29%  episode 229.1 steps  return   3.29  entropy 1.33
+  800,811 steps   43.6 min  summit   22%  explored   30%  episode 226.1 steps  return   3.55  entropy 1.31
+  803,535 steps   43.8 min  summit   26%  explored   31%  episode 225.7 steps  return   3.96  entropy 1.27
+  805,709 steps   43.9 min  summit   24%  explored   32%  episode 226.2 steps  return   3.78  entropy 1.26
+  808,378 steps   44.0 min  summit   22%  explored   31%  episode 226.1 steps  return   3.56  entropy 1.27
+  810,792 steps   44.1 min  summit   20%  explored   31%  episode 222.2 steps  return   3.35  entropy 1.29
+  813,225 steps   44.3 min  summit   20%  explored   32%  episode 218.2 steps  return   3.42  entropy 1.26
+  815,806 steps   44.4 min  summit   22%  explored   33%  episode 220.2 steps  return   3.64  entropy 1.24
+  818,540 steps   44.6 min  summit   22%  explored   33%  episode 216.8 steps  return   3.62  entropy 1.21
+  821,192 steps   44.7 min  summit   18%  explored   33%  episode 217.0 steps  return   3.13  entropy 1.21
+  823,637 steps   44.8 min  summit   16%  explored   33%  episode 219.2 steps  return   2.92  entropy 1.24
+  826,105 steps   45.0 min  summit   14%  explored   31%  episode 220.0 steps  return   2.61  entropy 1.28
+  828,839 steps   45.1 min  summit   10%  explored   31%  episode 212.9 steps  return   2.17  entropy 1.31
+  831,289 steps   45.3 min  summit    8%  explored   30%  episode 212.8 steps  return   2.01  entropy 1.31
+  833,809 steps   45.4 min  summit    4%  explored   30%  episode 213.0 steps  return   1.55  entropy 1.33
+  835,852 steps   45.5 min  summit    6%  explored   31%  episode 212.6 steps  return   1.85  entropy 1.30
+  838,222 steps   45.7 min  summit    8%  explored   32%  episode 212.1 steps  return   2.10  entropy 1.25
+  840,678 steps   45.8 min  summit   14%  explored   33%  episode 210.6 steps  return   2.74  entropy 1.18
+  843,268 steps   45.9 min  summit   16%  explored   33%  episode 212.1 steps  return   2.94  entropy 1.09
+  845,941 steps   46.1 min  summit   18%  explored   33%  episode 213.2 steps  return   3.22  entropy 1.13
+  848,460 steps   46.2 min  summit   18%  explored   33%  episode 214.9 steps  return   3.23  entropy 1.23
+  851,181 steps   46.4 min  summit   18%  explored   33%  episode 211.6 steps  return   3.25  entropy 1.28
+  853,627 steps   46.5 min  summit   18%  explored   33%  episode 216.0 steps  return   3.25  entropy 1.28
+  856,079 steps   46.6 min  summit   16%  explored   33%  episode 219.3 steps  return   3.05  entropy 1.23
+  858,392 steps   46.8 min  summit   18%  explored   33%  episode 222.4 steps  return   3.24  entropy 1.26
+  860,815 steps   46.9 min  summit   20%  explored   32%  episode 224.5 steps  return   3.43  entropy 1.23
+  863,376 steps   47.0 min  summit   20%  explored   32%  episode 223.5 steps  return   3.43  entropy 1.21
+  865,723 steps   47.2 min  summit   18%  explored   32%  episode 222.8 steps  return   3.18  entropy 1.11
+  868,521 steps   47.3 min  summit   20%  explored   32%  episode 219.6 steps  return   3.41  entropy 1.14
+  871,143 steps   47.5 min  summit   16%  explored   32%  episode 217.8 steps  return   3.02  entropy 1.15
+  873,501 steps   47.6 min  summit   18%  explored   32%  episode 216.6 steps  return   3.21  entropy 1.17
+  875,871 steps   47.7 min  summit   20%  explored   32%  episode 217.9 steps  return   3.39  entropy 1.21
+  878,497 steps   47.9 min  summit   22%  explored   32%  episode 217.8 steps  return   3.63  entropy 1.19
+  880,875 steps   48.0 min  summit   22%  explored   32%  episode 219.9 steps  return   3.63  entropy 1.23
+  883,631 steps   48.1 min  summit   24%  explored   32%  episode 220.9 steps  return   3.87  entropy 1.27
+  886,298 steps   48.3 min  summit   22%  explored   33%  episode 213.6 steps  return   3.66  entropy 1.31
+  888,857 steps   48.4 min  summit   20%  explored   32%  episode 217.2 steps  return   3.45  entropy 1.33
+  891,339 steps   48.6 min  summit   18%  explored   32%  episode 218.1 steps  return   3.18  entropy 1.31
+  893,788 steps   48.7 min  summit   16%  explored   33%  episode 217.2 steps  return   2.98  entropy 1.31
+  896,421 steps   48.9 min  summit   12%  explored   35%  episode 213.3 steps  return   2.68  entropy 1.32
+  898,891 steps   49.0 min  summit   12%  explored   36%  episode 209.8 steps  return   2.70  entropy 1.32
+  901,291 steps   49.1 min  summit   12%  explored   37%  episode 206.0 steps  return   2.75  entropy 1.30
+  903,638 steps   49.2 min  summit   14%  explored   39%  episode 201.7 steps  return   3.04  entropy 1.34
+  905,990 steps   49.4 min  summit   14%  explored   39%  episode 196.6 steps  return   3.05  entropy 1.35
+  908,653 steps   49.5 min  summit   16%  explored   41%  episode 197.7 steps  return   3.27  entropy 1.33
+  910,942 steps   49.6 min  summit   18%  explored   42%  episode 194.8 steps  return   3.53  entropy 1.34
+  913,427 steps   49.8 min  summit   24%  explored   43%  episode 188.0 steps  return   4.24  entropy 1.36
+  915,887 steps   49.9 min  summit   26%  explored   42%  episode 186.3 steps  return   4.33  entropy 1.35
+  918,263 steps   50.0 min  summit   28%  explored   42%  episode 187.9 steps  return   4.49  entropy 1.34
+  920,595 steps   50.2 min  summit   28%  explored   42%  episode 187.9 steps  return   4.50  entropy 1.34
+  923,278 steps   50.3 min  summit   30%  explored   42%  episode 189.1 steps  return   4.71  entropy 1.35
+  925,441 steps   50.4 min  summit   28%  explored   41%  episode 191.8 steps  return   4.49  entropy 1.36
+  928,111 steps   50.6 min  summit   28%  explored   42%  episode 192.9 steps  return   4.56  entropy 1.36
+  930,515 steps   50.7 min  summit   30%  explored   42%  episode 189.4 steps  return   4.80  entropy 1.36
+  932,830 steps   50.9 min  summit   28%  explored   44%  episode 188.0 steps  return   4.71  entropy 1.35
+  935,332 steps   51.0 min  summit   28%  explored   45%  episode 188.6 steps  return   4.72  entropy 1.36
+  937,826 steps   51.1 min  summit   28%  explored   45%  episode 192.0 steps  return   4.87  entropy 1.35
+  940,425 steps   51.3 min  summit   24%  explored   46%  episode 188.9 steps  return   4.53  entropy 1.36
+  943,028 steps   51.4 min  summit   24%  explored   46%  episode 188.0 steps  return   4.50  entropy 1.32
+  945,475 steps   51.5 min  summit   20%  explored   46%  episode 184.6 steps  return   4.05  entropy 1.33
+  948,287 steps   51.7 min  summit   20%  explored   46%  episode 182.2 steps  return   4.05  entropy 1.34
+  950,917 steps   51.9 min  summit   16%  explored   44%  episode 184.8 steps  return   3.54  entropy 1.36
+  953,356 steps   52.0 min  summit   14%  explored   44%  episode 187.5 steps  return   3.32  entropy 1.36
+  955,969 steps   52.2 min  summit   16%  explored   45%  episode 188.0 steps  return   3.53  entropy 1.37
+  958,358 steps   52.3 min  summit   10%  explored   44%  episode 188.3 steps  return   2.86  entropy 1.35
+  960,570 steps   52.4 min  summit   10%  explored   45%  episode 185.8 steps  return   2.88  entropy 1.34
+  963,044 steps   52.6 min  summit   10%  explored   45%  episode 188.3 steps  return   2.86  entropy 1.28
+  965,553 steps   52.7 min  summit   10%  explored   45%  episode 187.4 steps  return   2.81  entropy 1.31
+  968,165 steps   52.8 min  summit   12%  explored   45%  episode 185.3 steps  return   2.87  entropy 1.30
+  970,651 steps   53.0 min  summit   14%  explored   44%  episode 186.7 steps  return   3.03  entropy 1.29
+  973,293 steps   53.1 min  summit   18%  explored   44%  episode 183.7 steps  return   3.45  entropy 1.29
+  976,033 steps   53.3 min  summit   20%  explored   43%  episode 183.3 steps  return   3.64  entropy 1.30
+  978,539 steps   53.4 min  summit   20%  explored   41%  episode 184.1 steps  return   3.51  entropy 1.28
+  981,149 steps   53.5 min  summit   20%  explored   39%  episode 185.4 steps  return   3.45  entropy 1.30
+  983,591 steps   53.7 min  summit   18%  explored   38%  episode 191.6 steps  return   3.23  entropy 1.26
+  986,318 steps   53.8 min  summit   22%  explored   36%  episode 191.8 steps  return   3.51  entropy 1.22
+  989,156 steps   54.0 min  summit   22%  explored   34%  episode 194.0 steps  return   3.44  entropy 1.21
+  991,759 steps   54.2 min  summit   22%  explored   33%  episode 198.6 steps  return   3.46  entropy 1.24
+  994,581 steps   54.3 min  summit   18%  explored   33%  episode 202.6 steps  return   3.19  entropy 1.24
+  997,158 steps   54.5 min  summit   16%  explored   32%  episode 205.1 steps  return   2.90  entropy 1.22
+  999,889 steps   54.6 min  summit   16%  explored   32%  episode 207.8 steps  return   2.96  entropy 1.20
+1,002,425 steps   54.8 min  summit   16%  explored   31%  episode 209.4 steps  return   2.88  entropy 1.28
+1,004,964 steps   54.9 min  summit   16%  explored   31%  episode 213.3 steps  return   2.85  entropy 1.24
+1,007,384 steps   55.0 min  summit   20%  explored   31%  episode 211.5 steps  return   3.27  entropy 1.20
+1,009,777 steps   55.2 min  summit   24%  explored   30%  episode 210.2 steps  return   3.61  entropy 1.13
+1,012,328 steps   55.3 min  summit   20%  explored   30%  episode 209.9 steps  return   3.18  entropy 1.19
+1,014,925 steps   55.5 min  summit   20%  explored   29%  episode 216.4 steps  return   3.21  entropy 1.17
+1,017,655 steps   55.6 min  summit   18%  explored   29%  episode 215.9 steps  return   3.03  entropy 1.21
+1,020,047 steps   55.7 min  summit   22%  explored   28%  episode 218.2 steps  return   3.35  entropy 1.25
+1,022,450 steps   55.9 min  summit   24%  explored   29%  episode 215.4 steps  return   3.60  entropy 1.23
+1,024,803 steps   56.0 min  summit   22%  explored   28%  episode 217.0 steps  return   3.34  entropy 1.25
+1,027,572 steps   56.2 min  summit   22%  explored   28%  episode 217.0 steps  return   3.36  entropy 1.23
+1,029,784 steps   56.3 min  summit   18%  explored   28%  episode 215.4 steps  return   2.95  entropy 1.25
+1,032,699 steps   56.5 min  summit   20%  explored   28%  episode 211.5 steps  return   3.17  entropy 1.24
+1,035,175 steps   56.6 min  summit   14%  explored   28%  episode 211.5 steps  return   2.54  entropy 1.29
+1,037,544 steps   56.8 min  summit   20%  explored   29%  episode 206.2 steps  return   3.16  entropy 1.27
+1,040,275 steps   56.9 min  summit   22%  explored   29%  episode 203.6 steps  return   3.38  entropy 1.30
+1,042,919 steps   57.1 min  summit   22%  explored   30%  episode 201.9 steps  return   3.45  entropy 1.32
+1,045,679 steps   57.2 min  summit   20%  explored   31%  episode 197.8 steps  return   3.27  entropy 1.33
+1,048,126 steps   57.3 min  summit   18%  explored   32%  episode 194.9 steps  return   3.11  entropy 1.36
+1,050,687 steps   57.5 min  summit   22%  explored   34%  episode 189.2 steps  return   3.61  entropy 1.33
+1,053,092 steps   57.6 min  summit   24%  explored   35%  episode 186.2 steps  return   3.65  entropy 1.25
+1,055,686 steps   57.7 min  summit   22%  explored   35%  episode 195.0 steps  return   3.46  entropy 1.23
+1,058,243 steps   57.9 min  summit   24%  explored   35%  episode 198.1 steps  return   3.69  entropy 1.22
+1,060,648 steps   58.0 min  summit   26%  explored   36%  episode 197.9 steps  return   3.94  entropy 1.25
+1,063,227 steps   58.2 min  summit   26%  explored   36%  episode 203.0 steps  return   4.01  entropy 1.28
+1,065,500 steps   58.3 min  summit   20%  explored   36%  episode 212.3 steps  return   3.38  entropy 1.32
+1,068,200 steps   58.4 min  summit   22%  explored   36%  episode 208.1 steps  return   3.60  entropy 1.32
+1,070,548 steps   58.6 min  summit   20%  explored   35%  episode 210.2 steps  return   3.36  entropy 1.34
+1,073,034 steps   58.7 min  summit   24%  explored   35%  episode 211.5 steps  return   3.76  entropy 1.31
+1,075,577 steps   58.8 min  summit   20%  explored   34%  episode 210.1 steps  return   3.33  entropy 1.32
+1,078,085 steps   59.0 min  summit   18%  explored   33%  episode 214.3 steps  return   3.24  entropy 1.25
+1,080,834 steps   59.1 min  summit   20%  explored   32%  episode 207.1 steps  return   3.44  entropy 1.23
+1,083,643 steps   59.3 min  summit   18%  explored   31%  episode 202.2 steps  return   3.10  entropy 1.17
+1,086,468 steps   59.4 min  summit   16%  explored   31%  episode 196.3 steps  return   2.86  entropy 1.21
+1,089,300 steps   59.6 min  summit   16%  explored   30%  episode 197.2 steps  return   2.83  entropy 1.20
+1,091,825 steps   59.7 min  summit   16%  explored   29%  episode 194.2 steps  return   2.80  entropy 1.19
+1,094,209 steps   59.9 min  summit   20%  explored   29%  episode 191.0 steps  return   3.21  entropy 1.26
+1,096,682 steps   60.0 min  summit   22%  explored   29%  episode 192.3 steps  return   3.36  entropy 1.26
+1,099,158 steps   60.1 min  summit   26%  explored   29%  episode 192.0 steps  return   3.84  entropy 1.16
+1,101,471 steps   60.3 min  summit   28%  explored   29%  episode 192.2 steps  return   4.05  entropy 1.19
+1,103,893 steps   60.4 min  summit   26%  explored   29%  episode 195.4 steps  return   3.86  entropy 1.25
+1,106,392 steps   60.5 min  summit   26%  explored   29%  episode 197.3 steps  return   3.86  entropy 1.27
+1,109,090 steps   60.7 min  summit   26%  explored   30%  episode 196.6 steps  return   3.95  entropy 1.25
+1,111,454 steps   60.8 min  summit   26%  explored   31%  episode 192.6 steps  return   4.00  entropy 1.26
+1,113,990 steps   60.9 min  summit   30%  explored   31%  episode 183.5 steps  return   4.41  entropy 1.20
+1,116,558 steps   61.1 min  summit   26%  explored   31%  episode 187.3 steps  return   3.97  entropy 1.25
+1,119,078 steps   61.2 min  summit   22%  explored   31%  episode 185.5 steps  return   3.64  entropy 1.25
+1,121,407 steps   61.3 min  summit   18%  explored   30%  episode 187.5 steps  return   3.18  entropy 1.16
+1,123,896 steps   61.5 min  summit   18%  explored   30%  episode 188.5 steps  return   3.12  entropy 1.04
+1,126,108 steps   61.6 min  summit   18%  explored   29%  episode 187.6 steps  return   3.08  entropy 0.98
+1,128,658 steps   61.7 min  summit   16%  explored   28%  episode 193.8 steps  return   2.83  entropy 1.08
+1,130,770 steps   61.9 min  summit   18%  explored   27%  episode 196.4 steps  return   3.00  entropy 1.11
+1,133,418 steps   62.0 min  summit   20%  explored   26%  episode 195.0 steps  return   3.15  entropy 1.16
+1,136,060 steps   62.1 min  summit   18%  explored   25%  episode 197.3 steps  return   2.96  entropy 1.22
+1,138,595 steps   62.3 min  summit   24%  explored   25%  episode 201.4 steps  return   3.61  entropy 1.21
+1,141,125 steps   62.4 min  summit   26%  explored   25%  episode 200.8 steps  return   3.81  entropy 1.14
+1,143,475 steps   62.5 min  summit   28%  explored   24%  episode 203.9 steps  return   3.93  entropy 1.12
+1,145,761 steps   62.7 min  summit   28%  explored   24%  episode 200.4 steps  return   3.93  entropy 1.13
+1,148,198 steps   62.8 min  summit   30%  explored   23%  episode 199.1 steps  return   4.10  entropy 1.09
+1,150,731 steps   62.9 min  summit   30%  explored   23%  episode 198.6 steps  return   4.10  entropy 1.09
+1,153,065 steps   63.1 min  summit   30%  explored   23%  episode 197.3 steps  return   4.15  entropy 1.10
+1,155,732 steps   63.2 min  summit   30%  explored   23%  episode 192.5 steps  return   4.17  entropy 1.16
+1,158,192 steps   63.3 min  summit   28%  explored   23%  episode 201.9 steps  return   3.92  entropy 1.24
+1,160,549 steps   63.5 min  summit   26%  explored   23%  episode 205.4 steps  return   3.67  entropy 1.24
+1,162,805 steps   63.6 min  summit   18%  explored   22%  episode 213.6 steps  return   2.73  entropy 1.24
+1,165,402 steps   63.7 min  summit   18%  explored   23%  episode 208.8 steps  return   2.78  entropy 1.23
+1,167,563 steps   63.9 min  summit   18%  explored   23%  episode 209.9 steps  return   2.76  entropy 1.26
+1,170,395 steps   64.0 min  summit   18%  explored   23%  episode 205.8 steps  return   2.77  entropy 1.24
+1,172,885 steps   64.2 min  summit   20%  explored   24%  episode 201.3 steps  return   3.00  entropy 1.22
+1,175,259 steps   64.3 min  summit   20%  explored   24%  episode 195.4 steps  return   3.12  entropy 1.22
+1,177,725 steps   64.4 min  summit   24%  explored   25%  episode 197.2 steps  return   3.50  entropy 1.21
+1,180,076 steps   64.6 min  summit   30%  explored   26%  episode 182.9 steps  return   4.25  entropy 1.26
+1,182,538 steps   64.7 min  summit   34%  explored   27%  episode 169.4 steps  return   4.72  entropy 1.32
+1,184,789 steps   64.8 min  summit   32%  explored   28%  episode 171.4 steps  return   4.46  entropy 1.34
+1,187,341 steps   65.0 min  summit   32%  explored   28%  episode 168.0 steps  return   4.51  entropy 1.35
+1,189,586 steps   65.1 min  summit   30%  explored   29%  episode 168.3 steps  return   4.41  entropy 1.29
+1,192,069 steps   65.2 min  summit   36%  explored   31%  episode 169.2 steps  return   5.13  entropy 1.26
+1,194,673 steps   65.4 min  summit   30%  explored   31%  episode 167.7 steps  return   4.46  entropy 1.25
+1,197,082 steps   65.5 min  summit   26%  explored   31%  episode 165.8 steps  return   4.03  entropy 1.26
+1,199,367 steps   65.6 min  summit   22%  explored   31%  episode 167.7 steps  return   3.59  entropy 1.29
+1,201,676 steps   65.8 min  summit   24%  explored   32%  episode 168.0 steps  return   3.86  entropy 1.34
+Done. Saved models/summit_team.pt

@@ -1,0 +1,7 @@
+{
+  "library": "stable-baselines3",
+  "env_kwargs": {
+    "share_map": true,
+    "battery": 150.0
+  }
+}
